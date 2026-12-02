@@ -1,0 +1,7 @@
+{
+    "Ridge": 0.5405863309999859,
+    "Gradient Boosting": 2.6718886029999567,
+    "Gradient Boosting (500 graphs)": 11.865625453000007,
+    "MLP (ours)": 16.444672164999986,
+    "MiniSAGE GNN (ours)": 34.87847612199994
+}

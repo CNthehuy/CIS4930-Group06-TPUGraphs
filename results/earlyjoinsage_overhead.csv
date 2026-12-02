@@ -1,0 +1,4 @@
+Stage,Seconds
+NPZ decoding only,0.08006710300003306
+Training subprocess,6543.564976981001
+Full evaluation subprocess,245.64

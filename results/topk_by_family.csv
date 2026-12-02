@@ -1,0 +1,127 @@
+method,k,family,top_k_error
+Gradient Boosting,1,bert_pretraining.4x4.fp16,0.08393758703843915
+Gradient Boosting,1,inception_v3_batch_128_train,0.19896153420784118
+Gradient Boosting,1,mlperf_bert_batch_24_2x2,0.15529709708354478
+Gradient Boosting,1,resnet50.4x4.fp16,0.000432007374506673
+Gradient Boosting,1,resnet_v1_50_official_batch_128_bf16,0.12942533339856546
+Gradient Boosting,1,tf2_bert_pretrain_dynamic_batch_size,0.13053436950629554
+Gradient Boosting,1,unet_3d.4x4.bf16,0.6440205171735849
+Gradient Boosting,5,bert_pretraining.4x4.fp16,0.03950307716509147
+Gradient Boosting,5,inception_v3_batch_128_train,0.06819824551825908
+Gradient Boosting,5,mlperf_bert_batch_24_2x2,0.11021117541789885
+Gradient Boosting,5,resnet50.4x4.fp16,0.000432007374506673
+Gradient Boosting,5,resnet_v1_50_official_batch_128_bf16,0.06526311764985933
+Gradient Boosting,5,tf2_bert_pretrain_dynamic_batch_size,0.1266531550723591
+Gradient Boosting,5,unet_3d.4x4.bf16,0.27651456399066543
+Gradient Boosting (500 graphs),1,bert_pretraining.4x4.fp16,0.2039909879282524
+Gradient Boosting (500 graphs),1,inception_v3_batch_128_train,0.24108221313729813
+Gradient Boosting (500 graphs),1,mlperf_bert_batch_24_2x2,0.026221385746215808
+Gradient Boosting (500 graphs),1,resnet50.4x4.fp16,0.1230939527636496
+Gradient Boosting (500 graphs),1,resnet_v1_50_official_batch_128_bf16,0.1599909991616504
+Gradient Boosting (500 graphs),1,tf2_bert_pretrain_dynamic_batch_size,0.01587165725976807
+Gradient Boosting (500 graphs),1,unet_3d.4x4.bf16,0.054541043402022815
+Gradient Boosting (500 graphs),5,bert_pretraining.4x4.fp16,0.043589667250250305
+Gradient Boosting (500 graphs),5,inception_v3_batch_128_train,0.03531511545263013
+Gradient Boosting (500 graphs),5,mlperf_bert_batch_24_2x2,0.025637477735131146
+Gradient Boosting (500 graphs),5,resnet50.4x4.fp16,0.06677034408108166
+Gradient Boosting (500 graphs),5,resnet_v1_50_official_batch_128_bf16,0.102430416460842
+Gradient Boosting (500 graphs),5,tf2_bert_pretrain_dynamic_batch_size,0.01587165725976807
+Gradient Boosting (500 graphs),5,unet_3d.4x4.bf16,0.054541043402022815
+Random,1,bert_pretraining.4x4.fp16,0.5476899337499741
+Random,1,inception_v3_batch_128_train,4.5781666622926105
+Random,1,mlperf_bert_batch_24_2x2,0.17998092474202712
+Random,1,resnet50.4x4.fp16,1.8469837965840077
+Random,1,resnet_v1_50_official_batch_128_bf16,2.5687291456972066
+Random,1,tf2_bert_pretrain_dynamic_batch_size,0.045845308186117796
+Random,1,unet_3d.4x4.bf16,3.014442218571921
+Random,5,bert_pretraining.4x4.fp16,0.08748524203251078
+Random,5,inception_v3_batch_128_train,1.0059815460173258
+Random,5,mlperf_bert_batch_24_2x2,0.017705193392126235
+Random,5,resnet50.4x4.fp16,0.42579452330989076
+Random,5,resnet_v1_50_official_batch_128_bf16,0.561993553749416
+Random,5,tf2_bert_pretrain_dynamic_batch_size,0.015235171569176857
+Random,5,unet_3d.4x4.bf16,0.9341949267744554
+Ridge,1,bert_pretraining.4x4.fp16,0.16482794760221867
+Ridge,1,inception_v3_batch_128_train,0.7163511293177879
+Ridge,1,mlperf_bert_batch_24_2x2,0.022742569711992552
+Ridge,1,resnet50.4x4.fp16,0.03939011199811403
+Ridge,1,resnet_v1_50_official_batch_128_bf16,0.4020847738099445
+Ridge,1,tf2_bert_pretrain_dynamic_batch_size,0.008912212762926697
+Ridge,1,unet_3d.4x4.bf16,2.8933144989672264
+Ridge,5,bert_pretraining.4x4.fp16,0.008993032791106553
+Ridge,5,inception_v3_batch_128_train,0.17277288959916215
+Ridge,5,mlperf_bert_batch_24_2x2,0.018955907311784287
+Ridge,5,resnet50.4x4.fp16,0.03939011199811403
+Ridge,5,resnet_v1_50_official_batch_128_bf16,0.21519493264475495
+Ridge,5,tf2_bert_pretrain_dynamic_batch_size,0.008912212762926697
+Ridge,5,unet_3d.4x4.bf16,1.497995304584118
+EarlyJoinSAGE (10 configs),1,bert_pretraining.4x4.fp16,0.008593
+EarlyJoinSAGE (10 configs),1,inception_v3_batch_128_train,0.055621
+EarlyJoinSAGE (10 configs),1,mlperf_bert_batch_24_2x2,0.038124
+EarlyJoinSAGE (10 configs),1,resnet50.4x4.fp16,0.412817
+EarlyJoinSAGE (10 configs),1,resnet_v1_50_official_batch_128_bf16,0.25876
+EarlyJoinSAGE (10 configs),1,tf2_bert_pretrain_dynamic_batch_size,0.014798
+EarlyJoinSAGE (10 configs),1,unet_3d.4x4.bf16,0.23961
+EarlyJoinSAGE (10 configs),5,bert_pretraining.4x4.fp16,0.007226
+EarlyJoinSAGE (10 configs),5,inception_v3_batch_128_train,0.000678
+EarlyJoinSAGE (10 configs),5,mlperf_bert_batch_24_2x2,0.02532
+EarlyJoinSAGE (10 configs),5,resnet50.4x4.fp16,0.03939
+EarlyJoinSAGE (10 configs),5,resnet_v1_50_official_batch_128_bf16,0.112502
+EarlyJoinSAGE (10 configs),5,tf2_bert_pretrain_dynamic_batch_size,0.013928
+EarlyJoinSAGE (10 configs),5,unet_3d.4x4.bf16,0.201118
+EarlyJoinSAGE (20 configs),1,bert_pretraining.4x4.fp16,0.006943
+EarlyJoinSAGE (20 configs),1,inception_v3_batch_128_train,0.24643
+EarlyJoinSAGE (20 configs),1,mlperf_bert_batch_24_2x2,0.071017
+EarlyJoinSAGE (20 configs),1,resnet50.4x4.fp16,0.03939
+EarlyJoinSAGE (20 configs),1,resnet_v1_50_official_batch_128_bf16,0.149478
+EarlyJoinSAGE (20 configs),1,tf2_bert_pretrain_dynamic_batch_size,0.0169
+EarlyJoinSAGE (20 configs),1,unet_3d.4x4.bf16,0.23961
+EarlyJoinSAGE (20 configs),5,bert_pretraining.4x4.fp16,0.006943
+EarlyJoinSAGE (20 configs),5,inception_v3_batch_128_train,0.115687
+EarlyJoinSAGE (20 configs),5,mlperf_bert_batch_24_2x2,0.03697
+EarlyJoinSAGE (20 configs),5,resnet50.4x4.fp16,0.000432
+EarlyJoinSAGE (20 configs),5,resnet_v1_50_official_batch_128_bf16,0.032381
+EarlyJoinSAGE (20 configs),5,tf2_bert_pretrain_dynamic_batch_size,0.016143
+EarlyJoinSAGE (20 configs),5,unet_3d.4x4.bf16,0.0
+EarlyJoinSAGE (50 configs),1,bert_pretraining.4x4.fp16,0.007289
+EarlyJoinSAGE (50 configs),1,inception_v3_batch_128_train,0.141836
+EarlyJoinSAGE (50 configs),1,mlperf_bert_batch_24_2x2,0.090311
+EarlyJoinSAGE (50 configs),1,resnet50.4x4.fp16,0.000432
+EarlyJoinSAGE (50 configs),1,resnet_v1_50_official_batch_128_bf16,0.046366
+EarlyJoinSAGE (50 configs),1,tf2_bert_pretrain_dynamic_batch_size,0.014228
+EarlyJoinSAGE (50 configs),1,unet_3d.4x4.bf16,0.058708
+EarlyJoinSAGE (50 configs),5,bert_pretraining.4x4.fp16,0.007066
+EarlyJoinSAGE (50 configs),5,inception_v3_batch_128_train,0.117181
+EarlyJoinSAGE (50 configs),5,mlperf_bert_batch_24_2x2,0.048287
+EarlyJoinSAGE (50 configs),5,resnet50.4x4.fp16,0.000432
+EarlyJoinSAGE (50 configs),5,resnet_v1_50_official_batch_128_bf16,0.019768
+EarlyJoinSAGE (50 configs),5,tf2_bert_pretrain_dynamic_batch_size,0.008912
+EarlyJoinSAGE (50 configs),5,unet_3d.4x4.bf16,0.0
+MLP (ours),1,bert_pretraining.4x4.fp16,0.09308749645702322
+MLP (ours),1,inception_v3_batch_128_train,0.29383294195746135
+MLP (ours),1,mlperf_bert_batch_24_2x2,0.1384259003415031
+MLP (ours),1,resnet50.4x4.fp16,0.028398134567687763
+MLP (ours),1,resnet_v1_50_official_batch_128_bf16,0.06499533294000472
+MLP (ours),1,tf2_bert_pretrain_dynamic_batch_size,0.0321753812636166
+MLP (ours),1,unet_3d.4x4.bf16,0.5022007375733986
+MLP (ours),5,bert_pretraining.4x4.fp16,0.007763722521975386
+MLP (ours),5,inception_v3_batch_128_train,0.1257643347566837
+MLP (ours),5,mlperf_bert_batch_24_2x2,0.05843648907064705
+MLP (ours),5,resnet50.4x4.fp16,0.000432007374506673
+MLP (ours),5,resnet_v1_50_official_batch_128_bf16,0.006607301296971267
+MLP (ours),5,tf2_bert_pretrain_dynamic_batch_size,0.020285757382151496
+MLP (ours),5,unet_3d.4x4.bf16,0.0
+MiniSAGE GNN (ours),1,bert_pretraining.4x4.fp16,0.007324041270824088
+MiniSAGE GNN (ours),1,inception_v3_batch_128_train,0.1407856082681357
+MiniSAGE GNN (ours),1,mlperf_bert_batch_24_2x2,0.2724726022287589
+MiniSAGE GNN (ours),1,resnet50.4x4.fp16,0.000432007374506673
+MiniSAGE GNN (ours),1,resnet_v1_50_official_batch_128_bf16,0.09578731677116811
+MiniSAGE GNN (ours),1,tf2_bert_pretrain_dynamic_batch_size,0.029941775572773076
+MiniSAGE GNN (ours),1,unet_3d.4x4.bf16,0.0373112203550805
+MiniSAGE GNN (ours),5,bert_pretraining.4x4.fp16,0.007058447121632377
+MiniSAGE GNN (ours),5,inception_v3_batch_128_train,0.002172547121533301
+MiniSAGE GNN (ours),5,mlperf_bert_batch_24_2x2,0.16252786745024686
+MiniSAGE GNN (ours),5,resnet50.4x4.fp16,0.000432007374506673
+MiniSAGE GNN (ours),5,resnet_v1_50_official_batch_128_bf16,0.04404928951421994
+MiniSAGE GNN (ours),5,tf2_bert_pretrain_dynamic_batch_size,0.0163582792237974
+MiniSAGE GNN (ours),5,unet_3d.4x4.bf16,0.0

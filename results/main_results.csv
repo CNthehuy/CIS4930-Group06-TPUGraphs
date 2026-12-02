@@ -1,0 +1,8 @@
+method,Kernels,Mean_Measurements,Median_Measurements,Std_Dev,Min_Measurements,Max_Measurements,Reduction_Percent
+Random,100,189.66,30.78,624.07,2.0,4997.5,0.0
+Ridge,100,64.77,5.0,248.96,1.0,1858.0,65.85
+Gradient Boosting (500 graphs),100,58.37,2.5,308.66,1.0,2482.0,69.22
+Gradient Boosting,100,53.78,3.0,251.46,1.0,2346.0,71.64
+MLP (ours),100,31.58,2.0,133.46,1.0,1199.0,83.35
+MiniSAGE GNN (ours),100,19.54,1.0,68.76,1.0,424.0,89.7
+Oracle (ideal),100,1.0,1.0,0.0,1.0,1.0,
